@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".list">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:id="@+id/SONGS"
+        android:text="SONGS"
+        android:textSize="28dp"
+        android:textStyle="bold"
+        android:padding="18dp"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NO SONGS FOUNDS"
+        android:id="@+id/NOSONGS"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerView"
+        android:layout_below="@+id/SONGS"/>
+
+
+    <ListView
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:id="@+id/listViewSong"
+        android:dividerHeight="10sp"
+
+        android:padding="8dp">
+
+    </ListView>
+</RelativeLayout>
